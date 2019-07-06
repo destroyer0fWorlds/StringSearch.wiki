@@ -1,8 +1,8 @@
 ### Format
-1. All conditions must be enclosed in parentheses `()`:
-   * (FirstName[eq]John)
-   * (Age[gte]18)
-2. All operators must be enclosed in brackets `[]`:
+1. All conditions must be enclosed in parentheses '()':
+   * `(FirstName[eq]John)`
+   * `(Age[gte]18)`
+2. All operators must be enclosed in brackets '[]':
    * [and]
    * [or]
    * [eq]
@@ -11,6 +11,8 @@
    * Good: `(Content[startsw]Lorem ipsum dolor sit amet)`
 4. Nesting to any depth is supported
    * `(LastName[eq]Doe)[and]((FirstName[eq]John)[or](FirstName[eq]Doe))`
+5. Ranges are supported by using a dash '-'
+   * `(IQ[between]100-200)`
 ### Options
 The following are available operators
 
