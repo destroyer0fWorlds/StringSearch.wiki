@@ -7,8 +7,8 @@
    * [or]
    * [eq]
 3. Extra spaces will cause exceptions unless they only appear as part of the filter value:
-   * :x: Bad: `( Username [like  ]  johnDoe23  )[or  ]    (  Email[like]johnDoe23  )`
-   * :heavy_check_mark: Good: `(Content[startsw]Lorem ipsum dolor sit amet)`
+   * Bad: `( Username [like  ]  johnDoe23  )[or  ]    (  Email[like]johnDoe23  )`
+   * Good: `(Content[startsw]Lorem ipsum dolor sit amet)`
 4. Nesting to any depth is supported
    * `(LastName[eq]Doe)[and]((FirstName[eq]John)[or](FirstName[eq]Doe))`
 ### Options
