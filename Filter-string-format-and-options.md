@@ -10,7 +10,7 @@
    * Bad: `( Username [like  ]  johnDoe23  )[or  ]    (  Email[like]johnDoe23  )`
    * Good: `(Content[startsw]Lorem ipsum dolor sit amet)`
 4. Nesting to any depth is supported
-   * `(LastName[eq]Doe)[and]((FirstName[eq]John)[or](FirstName[eq]Doe))`
+   * `(LastName[eq]Doe)[and]((FirstName[eq]John)[or](FirstName[eq]Jane))`
 5. Ranges are supported by using a dash '-'
    * `(IQ[between]100-200)`
 ### Options
