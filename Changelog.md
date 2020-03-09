@@ -1,4 +1,3 @@
-# Changes
 ## 1.0.x.x
 * Initial commit
 ## 1.1.x.x
