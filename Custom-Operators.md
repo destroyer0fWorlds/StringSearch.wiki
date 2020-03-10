@@ -1,4 +1,4 @@
-If the [default operators](https://github.com/destroyer0fWorlds/StringSearch/wiki/Filter-string-format-and-options) do not suit your needs, you can override them with your own custom values.
+If the [default operators](https://github.com/destroyer0fWorlds/StringSearch/wiki/Default-Operators) do not suit your needs, you can override them with your own custom values.
 
 As of version 1.1, you can specify your own operators as part of the parser constructor or as a method parameter on the parse method itself.
 
