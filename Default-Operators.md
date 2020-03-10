@@ -2,7 +2,7 @@ The following are all of the available operators.
 
 See [here](https://github.com/destroyer0fWorlds/StringSearch/wiki/Custom-Operators) for how to override these with your own custom operators.
 
-| URL operator  | Description   |
+| Operator  | Description   |
 | ------------- | ------------- |
 | `[eq]` | `==` Equal to |
 | `[neq]` | `!=` Not equal to |
@@ -23,7 +23,7 @@ See [here](https://github.com/destroyer0fWorlds/StringSearch/wiki/Custom-Operato
 
 The following are available logic operators
 
-| URL operator  | Description   |
+| Operator  | Description   |
 | ------------- | ------------- |
 | `[and]` | And |
 | `[or]` | Or |
