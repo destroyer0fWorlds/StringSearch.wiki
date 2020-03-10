@@ -1,4 +1,4 @@
-The following are available operators.
+The following are all of the available operators.
 
 See [here](https://github.com/destroyer0fWorlds/StringSearch/wiki/Custom-Operators) for how to override these with your own custom operators.
 
